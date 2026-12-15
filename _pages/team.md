@@ -24,7 +24,10 @@ Jump to [staff](#staff), [master and bachelor students](#master-and-bachelor-stu
 {% endif %}
   
 <div class="col-sm-6 clearfix">
-  <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="25%" style="float: left" />
+
+  <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" 
+     style="float: left; width: 120px; height: 120px; object-fit: cover; margin-right: 15px; border-radius: 50%;" />
+ <!-- <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="25%" style="float: left" />
   <h4>{{ member.name }}</h4>
   <i>{{ member.info }} <!--<br>email: <{{ member.email }}>--></i> 
   <!-- Add the code below to show the focus if it exists in your data file -->
