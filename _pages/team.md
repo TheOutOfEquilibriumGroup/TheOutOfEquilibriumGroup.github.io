@@ -26,7 +26,7 @@ Jump to [staff](#staff), [master and bachelor students](#master-and-bachelor-stu
 <div class="col-sm-6 clearfix">
 
   <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" 
-     style="float: left; width: 120px; height: 150px; object-fit: cover; margin-right: 15px; border-radius: 0%;" />
+     style="float: left; width: 120px; height: 160px; object-fit: cover; margin-right: 15px; border-radius: 0%;" />
  <!-- <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="25%" style="float: left" /> -->
   <h4>{{ member.name }}</h4>
   <i>{{ member.info }} <!--<br>email: <{{ member.email }}>--></i> 
